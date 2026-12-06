@@ -1,0 +1,47 @@
+# First steps
+
+## Starting a session
+
+A project in Redwing is called a **session**. It is a folder holding `session.redwing` and a `Media` folder with every recording and imported file. Sessions are kept in `~/Music/Redwing` unless you save them elsewhere; once saved, a session is saved automatically while you work.
+
+- **File → New session** (<kbd>Ctrl</kbd>+<kbd>N</kbd>) starts an empty one.
+- **File → Open session** (<kbd>Ctrl</kbd>+<kbd>O</kbd>) opens a session, or a one-file package.
+- **File → Open recent** lists the last ten saved sessions; click one to open it.
+- A new session is not saved yet: it is kept in a temporary folder. **File → Save** (<kbd>Ctrl</kbd>+<kbd>S</kbd>) asks for a name the first time; closing it without saving asks whether to keep it.
+- **File → Save as…** (<kbd>Ctrl</kbd>+<kbd>Shift</kbd>+<kbd>S</kbd>) saves a copy under another name and goes on in the copy.
+- **File → Save as one file (.redwingz)** packs the session and all its media into one file you can copy or send. Opening a `.redwingz` unpacks it into a new session folder.
+- **File → Rename session…** gives the session a new name and moves its folder.
+- **File → Restore from a backup** brings back an earlier saved state; Redwing keeps backups of the session as you save.
+
+## Setting up your audio device
+
+Open **File → Options** (<kbd>Ctrl</kbd>+<kbd>P</kbd>) and choose the **Audio and MIDI** page. Pick the audio device, sample rate and buffer size, and enable your MIDI inputs. A smaller buffer means less delay when you play through effects and more load on the computer. On Windows the device type list also offers ASIO® drivers, the best choice for low delay (ASIO is a registered trademark of Steinberg Media Technologies GmbH). The top right of the main window shows the sample rate, the buffer size, the CPU load and the input and output delay.
+
+The Options window has four pages:
+
+| Page | What it holds |
+|---|---|
+| **Audio and MIDI** | Device, sample rate, buffer size, MIDI inputs. |
+| **Plugins** | Plugin folders, scanning for VST3 plugins. |
+| **Shortcuts** | Every keyboard shortcut, rebindable. |
+| **General** | The folder for new sessions, the state of MP3 export, and **Remote control (API)**. |
+
+## Your first recording
+
+1. Add a track with the **+** button, <kbd>Ctrl</kbd>+<kbd>T</kbd> or **Edit → New track**.
+2. Press the round **R** button on the track to arm it. Right-click it to choose the input channel (or a stereo pair of inputs, or MIDI in).
+3. Press the red **Record** button (<kbd>Ctrl</kbd>+<kbd>R</kbd>). Play or sing.
+4. Press <kbd>Space</kbd> to stop (the cursor stays where you stopped) or <kbd>Enter</kbd> to stop and return the cursor to where the recording began. The recording lands on the track as a clip. Redwing moves it earlier by the input delay of your device, so it lines up with what you heard.
+
+Turn on the **Metronome** (<kbd>Ctrl</kbd>+<kbd>Shift</kbd>+<kbd>M</kbd>) for a click. Right-click the metronome button to set a count-in of some bars before recording starts, the click sound, its volume and the accent on the first beat.
+
+## Track templates
+
+**Edit → New track from a template** adds a track saved earlier with **Save as a track template…** in a track header's menu.
+
+## Importing audio and MIDI
+
+Drag audio files (wav, flac, mp3, ogg, aiff) or MIDI files onto the timeline, or use **File → Import audio or MIDI files**. A MIDI file creates a MIDI track with its notes.
+
+---
+[← Start](Home) · [The main window →](The-main-window)

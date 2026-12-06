@@ -1,0 +1,44 @@
+# The main window
+
+From top to bottom the window has the menu, the **transport bar**, the **timeline** with its track headers, and a **bottom panel** that shows the mixer, the piano roll or the routing graph.
+
+## Transport bar
+
+Left to right: **New track**, go to start, stop, play, record, the position display (bars and beats, and minutes and seconds), the **tempo** and **time signature**, and toggle buttons for **loop**, **metronome**, **snap to grid** (with the **grid** list next to it) and **input monitoring**. At the right it shows the sample rate, the buffer size, CPU use and the device delay.
+
+**Play, pause and stop.** The **Play** button starts playback from the cursor and does nothing else. <kbd>Space</kbd> is pause: it stops where you pressed it, and pressing it again continues from there. <kbd>Enter</kbd> is stop: it stops and puts the cursor back where playback began, however you started it. <kbd>Ctrl</kbd>+<kbd>R</kbd> starts and stops recording. These keys work in plugin windows too, once you have clicked into a plugin of ours; in a text field they type as usual.
+
+## Tracks and headers
+
+Every track header shows the name, a volume slider with its value, a pan knob, **M** (mute), **S** (solo), the round **R** (arm for recording), a level meter, the **FX** button (the plugin chain) and **Env** (automation lanes). Drag the right edge of the header area to make it wider. Drag the **bottom edge** of a track to change its height; a taller track gets bigger controls. Double-click the edge to go back to the common height, and use <kbd>Ctrl</kbd> + wheel over the track list to change the common height. Over a header's volume or pan the mouse wheel scrolls the tracks as usual; hold <kbd>Ctrl</kbd> to change the value with the wheel (<kbd>Ctrl</kbd>+<kbd>Shift</kbd> for fine steps).
+
+Below the last track, double-click to add a track, or right-click for the add menu (**New track**, **New drum kit**, **Import**, **Paste here**). Drag a header by the track name to reorder tracks.
+
+Right-click a header for:
+
+- **Rename**, **Colour**, **Plugins…**
+- **Freeze track** and **Bounce in place** (see the chapter on freeze, bounce and stacks).
+- **Save as a track template…** (a track with its plugins, volume, pan and colour, ready for any project).
+- **Add track inside**, **Move into folder**, **Take out of folder** and **Make a summing stack**.
+- **New track for an instrument output**, for a multi-output instrument (see Plugins and VST3).
+- **Detect chords** and **Remove chords** (see Chords).
+- **Delete track** (can be undone). On a folder, **Delete track with the tracks inside** removes the whole folder.
+
+A track that is **frozen** is tinted blue and marked FROZEN in its header.
+
+## The bottom panel
+
+Three views share the bottom panel; switch with the buttons below it or the **View** menu:
+
+- **Mixer**: a strip for every track and the master.
+- **Piano roll**: the editor for the selected MIDI clip.
+- **Routing**: a graph of tracks, sends and outputs.
+
+**Hide** closes the panel, and a drag on its top edge changes its size. <kbd>Alt</kbd>+<kbd>M</kbd> shows or hides the mixer.
+
+## Zoom, scroll and follow
+
+<kbd>Ctrl</kbd> + mouse wheel zooms in time. <kbd>+</kbd> and <kbd>-</kbd> zoom in and out, <kbd>F</kbd> zooms to fit the whole project. The wheel scrolls up and down, <kbd>Shift</kbd> + wheel (or a sideways wheel) scrolls in time, and the bar below the lanes does too. With **Follow the playhead** on, the view scrolls by itself while playing.
+
+---
+[← First steps](First-steps) · [Editing clips →](Editing-clips)

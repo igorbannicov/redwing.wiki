@@ -1,0 +1,16 @@
+# MIDI and the piano roll
+
+A MIDI track holds MIDI clips and an instrument plugin. Arm it and record from a connected keyboard, or double-click an empty place on a MIDI track to create a clip. **Double-click a MIDI clip** to open it in the piano roll.
+
+In the piano roll:
+
+- **Double-click** to draw a note, drag to move it, drag its edge to resize it.
+- The **velocity lane** edits how hard each note is played.
+- **Controller and pitch-bend lanes** draw and erase control changes.
+- **Quantize** snaps notes to the grid.
+- A keyboard on the left plays the track's instrument so you can hear what you draw.
+
+**Export to a .mid file** is in the right-click menu of a MIDI clip. Several clips are written as one track each, placed as in the project, with the tempo map.
+
+---
+[← Automation](Automation) · [Chords →](Chords)
