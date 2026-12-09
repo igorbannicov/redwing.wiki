@@ -85,7 +85,7 @@ A new kit resets the mixer to its defaults. A saved session restores its mixer e
 
 ### Using separate outputs
 
-In Redwing, set the output of a mic channel to *Out 2* (or higher) and give the output its own track in Redwing (right-click the Drums track → **New track for an instrument output**). The channel then arrives on that track, ready for your own EQ, compression and effects. If an output is not enabled in the host, its channel plays on **Main** instead, so nothing goes silent.
+In Redwing, set the output of a mic channel to *Out 2* (or higher) and give the output its own track in Redwing (right-click the Drums track → **New track for an instrument output**). The channel then arrives on that track, ready for your own EQ, compression and effects. If an output is not enabled in the host, its channel plays on **Main** instead, so nothing goes silent. To use a track you already have, right-click it → **Play an instrument output on this track**.
 
 ## The GROOVES page
 

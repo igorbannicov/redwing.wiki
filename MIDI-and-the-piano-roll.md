@@ -4,11 +4,13 @@ A MIDI track holds MIDI clips and an instrument plugin. Arm it and record from a
 
 In the piano roll:
 
-- **Double-click** to draw a note, drag to move it, drag its edge to resize it.
+- **Double-click** to draw a note, drag to move it, drag its edge to resize it. **Drag over an empty place** to select the notes inside the rectangle (hold <kbd>Shift</kbd> to add to the selection); the selected notes then move, resize and change velocity together.
 - The **velocity lane** edits how hard each note is played.
 - **Controller and pitch-bend lanes** draw and erase control changes.
 - **Quantize** snaps notes to the grid.
 - A keyboard on the left plays the track's instrument so you can hear what you draw.
+- When the instrument names its notes (Drums does), the keyboard shows the names: kick, snare and so on.
+- <kbd>Shift</kbd> + wheel (or a sideways wheel) and the bar at the bottom scroll in time, the wheel scrolls up and down, <kbd>Ctrl</kbd> + wheel zooms.
 
 **Export to a .mid file** is in the right-click menu of a MIDI clip. Several clips are written as one track each, placed as in the project, with the tempo map.
 

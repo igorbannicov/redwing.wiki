@@ -21,6 +21,7 @@ Right-click a header for:
 - **Save as a track template…** (a track with its plugins, volume, pan and colour, ready for any project).
 - **Add track inside**, **Move into folder**, **Take out of folder** and **Make a summing stack**.
 - **New track for an instrument output**, for a multi-output instrument (see Plugins and VST3).
+- **Play an instrument output on this track**: this track, already there, receives one output of a multi-output instrument. Pick the ticked output again to take it away. A send from that instrument to this track is removed, because it would add the whole instrument on top.
 - **Detect chords** and **Remove chords** (see Chords).
 - **Delete track** (can be undone). On a folder, **Delete track with the tracks inside** removes the whole folder.
 
