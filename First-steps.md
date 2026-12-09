@@ -37,7 +37,7 @@ Turn on the **Metronome** (<kbd>Ctrl</kbd>+<kbd>Shift</kbd>+<kbd>M</kbd>) for a 
 
 ## Track templates
 
-**Edit → New track from a template** adds a track saved earlier with **Save as a track template…** in a track header's menu.
+**Edit → New track from a template** adds the track (or tracks) saved earlier with **Save as a track template…** in a track header's menu. A template keeps the plugins with their settings, volume, pan, colour and the routing between the saved tracks: outputs to another track, sends, instrument outputs and folders. What pointed to a track that was not saved, and device outputs, go back to the master.
 
 ## Importing audio and MIDI
 
