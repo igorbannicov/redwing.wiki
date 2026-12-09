@@ -25,4 +25,5 @@
 - [Keyboard shortcuts](Keyboard-shortcuts)
 - [Folders and files](Folders-and-files)
 - [Troubleshooting](Troubleshooting)
+- [Mastering](Mastering)
 - [Licences](Licences)

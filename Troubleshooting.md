@@ -12,4 +12,4 @@
 | No Synth, Bass, Guitar or Piano sound | The track must be armed or hold a MIDI clip; Bass, Guitar and Piano also need their samples. |
 
 ---
-[← Folders and files](Folders-and-files) · [Licences →](Licences)
+[← Folders and files](Folders-and-files) · [Mastering →](Mastering)

@@ -9,4 +9,4 @@
 - Drum kits by the **DrumGizmo** team (Creative Commons Attribution 4.0); MuldjordKit asks for "Drum samples provided by DrumGizmo.org" in album credits. CrocellKit: kit setup by Andreas (Crocell), mic setup by Jacob Olsen of JBOSound, prepared by Lars Muldjord.
 
 ---
-[← Troubleshooting](Troubleshooting)
+[← Mastering](Mastering)
