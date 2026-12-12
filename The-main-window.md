@@ -35,7 +35,7 @@ Three views share the bottom panel; switch with the buttons below it or the **Vi
 
 - **Mixer**: a strip for every track and the master.
 - **Piano roll**: the editor for the selected MIDI clip.
-- **Routing**: a graph of tracks, sends and outputs.
+- **Routing**: the rack, where every route of the project is a cable.
 
 **Hide** closes the panel, and a drag on its top edge changes its size. <kbd>Alt</kbd>+<kbd>M</kbd> shows or hides the mixer.
 
