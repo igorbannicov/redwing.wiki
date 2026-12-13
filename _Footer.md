@@ -1,1 +1,1 @@
-Redwing 0.9.3-alpha · generated from docs/manual/redwing.md; do not edit here.
+Redwing 0.9.5-beta · generated from docs/manual/redwing.md; do not edit here.
