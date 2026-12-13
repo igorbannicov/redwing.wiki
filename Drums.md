@@ -140,4 +140,4 @@ When you use several Drums plugins in one project, they share one copy of the ki
 - **Several outputs.** Send the kick and snare to their own outputs for parallel compression in your project.
 
 ---
-[← Synth](Synth) · [Vocal Strip →](Vocal-Strip)
+[← Synth](Synth) · [Bass, Guitar and Piano →](Bass-Guitar-and-Piano)

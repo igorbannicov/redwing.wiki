@@ -19,7 +19,6 @@
 - [Effects](Effects)
 - [Synth](Synth)
 - [Drums](Drums)
-- [Vocal Strip](Vocal-Strip)
 - [Bass, Guitar and Piano](Bass-Guitar-and-Piano)
 - [Lo-Fi and Transient Shaper](Lo-Fi-and-Transient-Shaper)
 - [Keyboard shortcuts](Keyboard-shortcuts)

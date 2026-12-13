@@ -15,7 +15,7 @@ A project in Redwing is called a **session**. It is a folder holding `session.re
 
 ## Setting up your audio device
 
-Open **File → Options** (<kbd>Ctrl</kbd>+<kbd>P</kbd>) and choose the **Audio and MIDI** page. Pick the audio device, sample rate and buffer size, and enable your MIDI inputs. A smaller buffer means less delay when you play through effects and more load on the computer. On Windows the device type list also offers ASIO® drivers, the best choice for low delay (ASIO is a registered trademark of Steinberg Media Technologies GmbH). The top right of the main window shows the sample rate, the buffer size, the CPU load and the input and output delay.
+Open **File → Options** (<kbd>Ctrl</kbd>+<kbd>P</kbd>) and choose the **Audio and MIDI** page. Pick the audio device, sample rate and buffer size, and enable your MIDI inputs. A smaller buffer means less delay when you play through effects and more load on the computer. On Windows the device type list also offers ASIO® drivers, the best choice for low delay (ASIO is a registered trademark of Steinberg Media Technologies GmbH). The top right of the main window shows the sample rate, the buffer size, the CPU load, the input and output delay, and XRUN: the number of dropouts since the device was opened. If it grows while you play, raise the buffer size. Tracks that do not feed each other are processed on different processor cores.
 
 The Options window has four pages:
 
@@ -38,6 +38,8 @@ Turn on the **Metronome** (<kbd>Ctrl</kbd>+<kbd>Shift</kbd>+<kbd>M</kbd>) for a 
 ## Track templates
 
 **Edit → New track from a template** adds the track (or tracks) saved earlier with **Save as a track template…** in a track header's menu. A template keeps the plugins with their settings, volume, pan, colour and the routing between the saved tracks: outputs to another track, sends, instrument outputs and folders. What pointed to a track that was not saved, and device outputs, go back to the master.
+
+Three voice chains come with Redwing at the top of the same menu: **Voiceover**, **Podcast** and **Vocal**. Each adds a track with our plugins already set up (high pass, denoiser, de-esser, EQ, compressor, limiter and more); treat the settings as a starting point and set the gate and the compressor by ear.
 
 ## Importing audio and MIDI
 

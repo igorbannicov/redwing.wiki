@@ -18,7 +18,7 @@ Redwing is a multitrack recording studio. You record or import audio, play MIDI,
 
 ### How this manual is organised
 
-The first chapters take you from an empty project to a finished mix. Later chapters cover editing, takes, tempo, automation and the details of each window. Then come Redwing's own plugins: the effects, the Synth, Drums, Vocal Strip, Mastering and the smaller ones. The last chapters list every keyboard shortcut, the folders and the licences.
+The first chapters take you from an empty project to a finished mix. Later chapters cover editing, takes, tempo, automation and the details of each window. Then come Redwing's own plugins: the effects, the Synth, Drums, Mastering and the smaller ones. The last chapters list every keyboard shortcut, the folders and the licences.
 
 > [!TIP]
 > **Learn by right-clicking**
@@ -58,7 +58,6 @@ This installs the program, its menu entry and its plugins (into `~/.vst3/Redwing
 - [Effects](Effects)
 - [Synth](Synth)
 - [Drums](Drums)
-- [Vocal Strip](Vocal-Strip)
 - [Bass, Guitar and Piano](Bass-Guitar-and-Piano)
 - [Lo-Fi and Transient Shaper](Lo-Fi-and-Transient-Shaper)
 - [Keyboard shortcuts](Keyboard-shortcuts)

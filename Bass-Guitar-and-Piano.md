@@ -28,4 +28,4 @@ Samples live in `~/Documents/Redwing/Guitar/Library`.
 Upright Piano KW (full and small), Old Piano FB (honky-tonk), two FM electric pianos and Scarypiano. The window works like Bass: library, preset, **DRIVE**, **TONE**, **LEVEL**. Libraries live in `~/Documents/Redwing/Piano/Libraries`.
 
 ---
-[← Vocal Strip](Vocal-Strip) · [Lo-Fi and Transient Shaper →](Lo-Fi-and-Transient-Shaper)
+[← Drums](Drums) · [Lo-Fi and Transient Shaper →](Lo-Fi-and-Transient-Shaper)

@@ -19,6 +19,22 @@ Silences the guitar between notes. The threshold is drawn on the signal graph so
 | **Attack** | 0.1 to 50 ms | 1 ms |
 | **Release** | 5 to 1000 ms | 100 ms |
 
+## Denoiser
+
+Removes background noise from a voice: hiss, fans, computer hum and room tone.
+
+| Control | Range | Default |
+|---|---|---|
+| **Amount** | 0 to 100 % | 70 % |
+| **Mode** | AI or Classic | AI |
+
+**AI** uses [RNNoise](https://gitlab.xiph.org/xiph/rnnoise), a neural network trained on speech and noise. **Classic** is a spectral gate that follows the noise floor by itself and works best on steady noise. The **Mode** button switches between them. More **Amount** is cleaner but can make the voice thin or watery; for singing 25 to 30 % is usually enough.
+
+> [!WARNING]
+> **Monitoring while you sing**
+>
+> The Denoiser adds a delay of about 30 ms in both modes. Redwing lines the track up automatically, but the delay is too long for monitoring yourself through it: switch it on after recording.
+
 ## Compressor
 
 A Dyna Comp style compressor. **Sustain** lowers the threshold and raises the ratio together, with automatic makeup gain. **Blend** mixes in the dry sound for parallel compression.
@@ -29,6 +45,31 @@ A Dyna Comp style compressor. **Sustain** lowers the threshold and raises the ra
 | **Attack** | 1 to 50 ms | 1 ms |
 | **Level** | -12 to 12 dB | 0 dB |
 | **Blend** | 0 to 100 % | 100 % |
+
+## De-Esser
+
+Tames harsh *s* and *sh* sounds by lowering a band around the chosen frequency, only while it is loud.
+
+| Control | Range | Default |
+|---|---|---|
+| **Freq** | 3 to 10 kHz | 6.5 kHz |
+| **Thresh** | -50 to 0 dB | -28 dB |
+| **Range** | 0 to 20 dB (the most it reduces) | 6 dB |
+
+Set **Freq** lower for male voices and higher for female ones.
+
+## Leveler
+
+Slowly raises quiet passages and lowers loud ones towards a target loudness, the way you would ride the fader by hand. It stands still in the pauses, and it does not change the character of single words the way a compressor does.
+
+| Control | Range | Default |
+|---|---|---|
+| **Amount** | 0 to 100 % (up to ±12 dB) | 50 % |
+
+> [!TIP]
+> **A voice chain**
+>
+> For speech or singing put these on one track, in this order: **High Pass**, **Denoiser**, **Noise Gate**, **De-Esser**, an EQ, **Leveler**, **Compressor**, **Saturator**, **Reverb** or **Delay**, **Limiter**.
 
 ## Overdrive
 
@@ -133,6 +174,15 @@ A Big Muff style fuzz with two clipping stages (oversampled four times).
 | **Tone** | 0 to 10 | 5 |
 | **Level** | 0 to 10 | 5 |
 | **Bias** | 0 to 10 | 5 |
+
+## Saturator
+
+A parallel soft clipper that adds warmth and a little harmonic density, for voices or anything else.
+
+| Control | Range | Default |
+|---|---|---|
+| **Drive** | 0 to 100 % | 25 % |
+| **Mix** | 0 to 100 % | 50 % |
 
 ## Parametric EQ
 
@@ -282,6 +332,60 @@ A reverb whose tail is shifted up an octave and fed back in, for glassy, rising 
 | **Tone** | 0 to 10 | 6 |
 | **Mix** | 0 to 10 | 4 |
 
+## Pitch Correction
+
+Pulls a sung note to the nearest note of the key. For **one voice at a time**: chords and several singers on one track are not corrected.
+
+| Control | Range | Default |
+|---|---|---|
+| **Key** | C to B | C |
+| **Scale** | Chromatic (every semitone), Major, Minor (natural) | Chromatic |
+| **Speed** | 0 to 400 ms: how fast the pitch is pulled | 40 ms |
+| **Amount** | 0 to 100 %: how far it is pulled | 100 % |
+| **Voice** | Bass, Baritone, Tenor, Alto, Soprano: who is singing | Bass |
+
+**Voice** sets the lowest note the plugin hears: the higher the voice, the shorter the delay. A note below that passes uncorrected.
+
+| Voice | Lowest note heard | Delay |
+|---|---|---|
+| **Bass** | 75 Hz (about D2) | 29 ms |
+| **Baritone** | 95 Hz (F#2) | 23 ms |
+| **Tenor** | 125 Hz (B2) | 18 ms |
+| **Alto** | 170 Hz (F3) | 13 ms |
+| **Soprano** | 240 Hz (B3) | 9 ms |
+
+The big readout shows the note the voice is pulled to and how far it was from it, in cents.
+
+- For a natural result keep **Speed** at 40 to 150 ms: vibrato and slides between notes survive.
+- **Speed** 0 gives the hard, robotic effect.
+- If you know the key of the song, set it with **Major** or **Minor**: notes outside it are then never chosen.
+
+It hears pitches up to 1000 Hz. Consonants, breaths and silence pass as they are. Redwing lines the delay up on playback. To monitor yourself through it while you sing, pick the highest **Voice** that still covers your lowest note and keep the sound card's buffer small.
+
+## Utility
+
+The small jobs on any track or bus.
+
+| Control | Range | Default |
+|---|---|---|
+| **Gain** | -24 to +24 dB | 0 dB |
+| **Width** | 0 to 200 % (0 is mono, 100 leaves it as it is) | 100 % |
+| **Balance** | -100 (left only) to 100 (right only) | 0 |
+| **Mono** | on or off | off |
+| **Invert L**, **Invert R** | flip the phase of one side | off |
+
+The phase is inverted before the width and mono, so you can mend an out-of-phase recording and then fold it to mono.
+
+## Meter
+
+Shows how loud a track, a bus or the master is, without changing the sound.
+
+- **Momentary** (the last 400 ms), **Short term** (the last 3 s) and **Integrated** (everything since the last reset, pauses left out) loudness in LUFS, as in ITU-R BS.1770.
+- **True peak** in dBTP: the highest peak since the last reset, including peaks between samples.
+- **Spectrum**: the frequencies from 20 Hz to 20 kHz.
+
+**Reset** starts the integrated loudness and the true peak again: press it, then play the part you want to measure. Put the Meter last in the chain to measure what comes out of it.
+
 ## Sidechain ducking
 
 Some effects have a **ducking** section for use with a sidechain input (when the host provides one). While the sidechain signal is loud, the effect fades towards the dry sound.
@@ -297,7 +401,7 @@ The High Pass, Low Pass and Band Pass filters and the Graphic, Parametric and Sp
 
 ## Stereo
 
-The EQs and the filters work in stereo. The dynamics plugins (gate, compressor, limiter, multiband compressor) process each channel. The other effects sum their input to mono and give a stereo result.
+The EQs and the filters work in stereo. The dynamics plugins (gate, compressor, limiter, multiband compressor), the Denoiser, De-Esser, Leveler and Saturator process each channel. Utility and Meter work in stereo too. The other effects sum their input to mono and give a stereo result.
 
 Amp models (`.nam`) and cabinet impulse responses are not included: put your own into `~/Documents/Redwing/AmpSim` and `~/Documents/Redwing/CabSim`. Subfolders become submenus.
 
