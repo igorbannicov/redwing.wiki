@@ -6,7 +6,7 @@ Each track has a strip: a **+ plugin** slot list, a pan knob, an output selector
 
 ## Plugins and VST3
 
-Click **+ plugin** (or the **FX** button on a track header) to add an effect or an instrument. Open **File → Options → Plugins** and scan the folders first; Redwing finds the VST3 plugins in the standard folders and in the ones you add. The FX window shows the track's chain on the left and the editor of the picked plugin on the right; **double-click a plugin name** to open its editor in a window of its own. The plugin state is saved with the session.
+Click **+ plugin** (or the **FX** button on a track header) to add an effect or an instrument. The menu is in groups: instruments, our effects by what they do (guitar, dynamics, EQ and so on), other makers' effects by the maker. Open **File → Options → Plugins** and scan the folders first; Redwing finds the VST3 plugins in the standard folders and in the ones you add. The FX window shows the track's chain on the left and the editor of the picked plugin on the right; **double-click a plugin name** to open its editor in a window of its own. The plugin state is saved with the session.
 
 **Dragging plugins.** Drag a row of the FX window or a slot in the mixer onto another track or another place in a chain. Dragging a track's **FX** button carries the whole chain. Hold <kbd>Ctrl</kbd> to copy instead of moving. Undo and redo work.
 
