@@ -15,4 +15,4 @@ A progress window appears; you can cancel it.
 > MP3 export uses ffmpeg, which is installed separately (on Ubuntu: `sudo apt install ffmpeg`). **Options → General** shows whether Redwing found it. WAV export works without it.
 
 ---
-[← Chords](Chords) · [Who is humming? →](Who-is-humming)
+[← Chords](Chords) · [Trouble Spot →](Trouble-Spot)

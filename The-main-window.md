@@ -6,6 +6,8 @@ From top to bottom the window has the menu, the **transport bar**, the **timelin
 
 Left to right: **New track**, go to start, stop, play, record, the position display (bars and beats, and minutes and seconds), the **tempo** and **time signature**, and toggle buttons for **loop**, **metronome**, **snap to grid** (with the **grid** list next to it) and **input monitoring**. At the right it shows the sample rate, the buffer size, CPU use and the device delay.
 
+![The transport bar: play controls, the clock, tempo, time signature, the branch button and the grid.](images/transport.png)
+
 **Play, pause and stop.** The **Play** button starts playback from the cursor and does nothing else. <kbd>Space</kbd> is pause: it stops where you pressed it, and pressing it again continues from there. <kbd>Enter</kbd> is stop: it stops and puts the cursor back where playback began, however you started it. <kbd>Ctrl</kbd>+<kbd>R</kbd> starts and stops recording. These keys work in plugin windows too, once you have clicked into a plugin of ours; in a text field they type as usual.
 
 ## Tracks and headers

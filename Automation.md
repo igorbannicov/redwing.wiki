@@ -2,6 +2,8 @@
 
 Click **Env** on a track to open envelope lanes for its **volume**, **pan**, **mute** or **any parameter of any VST3 plugin on the track**. Click a lane to add points, drag them to shape the curve, and choose the shape of each segment (straight, square or smooth) from the right-click menu. Drag the bottom edge of a lane to change its height.
 
+![An automation lane under a track: the volume of the Guitar track.](images/automation.png)
+
 Each track has an automation **mode**:
 
 | Mode | What it does |

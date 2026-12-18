@@ -11,4 +11,4 @@
 EQ cuts made on a track can be removed with **Clear the EQ cuts** in its header menu.
 
 ---
-[← Who is humming?](Who-is-humming) · [Stems and audio to MIDI →](Stems-and-audio-to-MIDI)
+[← Trouble Spot](Trouble-Spot) · [Stems and audio to MIDI →](Stems-and-audio-to-MIDI)

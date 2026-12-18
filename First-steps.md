@@ -51,6 +51,8 @@ A template always makes a new track. To put a set of plugins on a track you alre
 
 A branch is another version of the arrangement inside the same session: the tracks with their clips, MIDI, automation, plugins and fader settings, the markers and the tempo. The audio files are shared, so a branch costs almost no disk space. The master channel and the routing of the master stay as they are.
 
+![The branch button after the time signature shows the branch you are in.](images/transport.png)
+
 Click the button after the time signature on the transport bar. The first **New branch from here...** turns what you have into **Main** and makes a copy you can try things in. Choosing another branch in the list switches to it, also while the music plays: the master goes silent for a moment and comes back, so there is no click. Plugins that two branches share stay loaded, which keeps the switch quick.
 
 **Take a track from...** copies one track from another branch into this one: everything, or only its clips and automation, its plugin chain, or its fader, pan, EQ, mute and solo. A track that you deleted here comes back whole. Taking a track is one undo step. Switching branches clears the undo history, as opening another session would, so finish what you are doing first. **Rename this branch...** and **Delete a branch** are in the same menu; the branch you are in cannot be deleted. The remote control has `branch.*` methods.

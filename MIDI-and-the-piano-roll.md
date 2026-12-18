@@ -2,6 +2,8 @@
 
 A MIDI track holds MIDI clips and an instrument plugin. Arm it and record from a connected keyboard, or double-click an empty place on a MIDI track to create a clip. **Double-click a MIDI clip** to open it in the piano roll.
 
+![The piano roll in the bottom panel: notes on top, velocities below.](images/piano-roll.png)
+
 In the piano roll:
 
 - **Double-click** on an empty place to draw a note, **double-click on a note** to delete it, drag to move it, drag its edge to resize it. **Drag over an empty place** to select the notes inside the rectangle (hold <kbd>Shift</kbd> to add to the selection); the selected notes then move, resize and change velocity together.

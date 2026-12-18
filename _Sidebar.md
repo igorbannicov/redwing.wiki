@@ -12,7 +12,7 @@
 - [MIDI and the piano roll](MIDI-and-the-piano-roll)
 - [Chords](Chords)
 - [Rendering](Rendering)
-- [Who is humming?](Who-is-humming)
+- [Trouble Spot](Trouble-Spot)
 - [Mix doctor and reference](Mix-doctor-and-reference)
 - [Stems and audio to MIDI](Stems-and-audio-to-MIDI)
 - [Remote control](Remote-control)

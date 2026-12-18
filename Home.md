@@ -2,7 +2,7 @@
 
 *A multitrack recording studio with its own effects and instruments: audio, MIDI and VST3 plugins in one soft, uncluttered window.*
 
-Version 0.9.7-beta
+Version 0.10.0-beta
 
 ## Welcome to Redwing
 
@@ -51,7 +51,7 @@ This installs the program, its menu entry and its plugins (into `~/.vst3/Redwing
 - [MIDI and the piano roll](MIDI-and-the-piano-roll)
 - [Chords](Chords)
 - [Rendering](Rendering)
-- [Who is humming?](Who-is-humming)
+- [Trouble Spot](Trouble-Spot)
 - [Mix doctor and reference](Mix-doctor-and-reference)
 - [Stems and audio to MIDI](Stems-and-audio-to-MIDI)
 - [Remote control](Remote-control)

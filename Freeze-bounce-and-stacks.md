@@ -12,6 +12,8 @@
 
 A **folder** is a track with other tracks inside it. The tracks inside play through the folder: its fader, plugins, mute and solo act on all of them, and you can fold it away. The chevron folds in two steps: first the tracks inside are shown at half height (name, volume, pan, FX), then they are hidden; and back the same way. Drag a track header onto another one to put it inside; drop it between two tracks to move it there.
 
+![A folder: the tracks inside are indented and play through it.](images/folders.png)
+
 **Make a summing stack with this track** creates a folder where the track is and puts the track in it. Drag more tracks onto it. This is the quick way to make a drum bus or a vocal group. **New drum kit** (Edit menu) creates a "Drums" folder with a track for every drum of a multitrack kit.
 
 ---

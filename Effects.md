@@ -2,16 +2,20 @@
 
 Redwing's effects are ordinary VST3 plugins: add them to a track like any other plugin. Each has a **POWER** switch. Together they make a guitar rig: put a gate, a drive, **Amp Sim**, **Cab Sim** and the time effects on one track.
 
-![Amp Sim in the FX window.](images/amp-sim.png)
+![Amp Sim.](images/amp-sim.png)
 
 
 ## Tuner
 
 A tuner with two modes, chosen with **MODE**: **Chromatic** shows the nearest note, **Guitar** shows the nearest string of the tuning picked with **TUNING** (Standard, Drop D, Drop C, Half Step Down, Open G, Open D, Open E, Open A, DADGAD). The guitar passes through, or is muted with **MUTE**.
 
+![Tuner.](images/fx-tuner.png)
+
 ## Noise Gate
 
 Silences the guitar between notes. The threshold is drawn on the signal graph so you can set it by eye.
+
+![Noise Gate.](images/fx-noisegate.png)
 
 | Control | Range | Default |
 |---|---|---|
@@ -22,6 +26,8 @@ Silences the guitar between notes. The threshold is drawn on the signal graph so
 ## Denoiser
 
 Removes background noise from a voice: hiss, fans, computer hum and room tone.
+
+![Denoiser.](images/fx-denoiser.png)
 
 | Control | Range | Default |
 |---|---|---|
@@ -39,6 +45,8 @@ Removes background noise from a voice: hiss, fans, computer hum and room tone.
 
 A Dyna Comp style compressor. **Sustain** lowers the threshold and raises the ratio together, with automatic makeup gain. **Blend** mixes in the dry sound for parallel compression.
 
+![Compressor.](images/fx-compressor.png)
+
 | Control | Range | Default |
 |---|---|---|
 | **Sustain** | 0 to 10 | 5 |
@@ -49,6 +57,8 @@ A Dyna Comp style compressor. **Sustain** lowers the threshold and raises the ra
 ## De-Esser
 
 Tames harsh *s* and *sh* sounds by lowering a band around the chosen frequency, only while it is loud.
+
+![De-Esser.](images/fx-deesser.png)
 
 | Control | Range | Default |
 |---|---|---|
@@ -62,6 +72,8 @@ Set **Freq** lower for male voices and higher for female ones.
 
 Slowly raises quiet passages and lowers loud ones towards a target loudness, the way you would ride the fader by hand. It stands still in the pauses, and it does not change the character of single words the way a compressor does.
 
+![Leveler.](images/fx-leveler.png)
+
 | Control | Range | Default |
 |---|---|---|
 | **Amount** | 0 to 100 % (up to ±12 dB) | 50 % |
@@ -74,6 +86,8 @@ Slowly raises quiet passages and lowers loud ones towards a target loudness, the
 ## Overdrive
 
 A TS808 style overdrive, with the clipping in the feedback loop.
+
+![Overdrive.](images/fx-overdrive.png)
 
 | Control | Range | Default |
 |---|---|---|
@@ -98,6 +112,8 @@ Runs Neural Amp Modeler (NAM) captures of real amplifiers. **AMP MODEL** chooses
 ## Tube Amp
 
 A guitar amplifier built from its circuit, not from a recording: 12AX7 gain stages (one of them cold-biased, so it clips on one side first), the gain control with its bright capacitor, a treble/middle/bass tone stack, the master volume, and a push-pull power stage with an output transformer, a speaker load and negative feedback that sags under load. Every part is calculated sample by sample at four times the sample rate. It has no speaker, so put **Cab Sim** after it.
+
+![Tube Amp.](images/fx-tubeamp.png)
 
 **Model** switches between four amps, each with the part values of a classic high-gain head (taken from published schematics; a few values that could not be read are the usual ones for that stage):
 
@@ -126,6 +142,8 @@ A guitar amplifier built from its circuit, not from a recording: 12AX7 gain stag
 
 Plays up to two cabinet impulse responses at once, each with its own level. **CABINET IR** and **CABINET IR 2** choose the impulses; every WAV, AIFF or FLAC file in `~/Documents/Redwing/CabSim` is listed (subfolders as submenus), and **Choose file…** takes any other. Use two different cabinets or microphones and blend them with the levels.
 
+![Cab Sim.](images/fx-cabsim.png)
+
 | Control | Range | Default |
 |---|---|---|
 | **Level A** | -24 to 12 dB | 0 dB |
@@ -135,6 +153,8 @@ Plays up to two cabinet impulse responses at once, each with its own level. **CA
 
 A GE-7 style graphic EQ with seven octave bands from 100 Hz to 6.4 kHz and a **Level** control, with a live spectrum. Every band goes ±15 dB, and every band and the level are 0 dB by default.
 
+![Graphic EQ.](images/fx-graphiceq.png)
+
 | Band | Range |
 |---|---|
 | **100 Hz**, **200 Hz**, **400 Hz**, **800 Hz**, **1.6 kHz**, **3.2 kHz**, **6.4 kHz** | −15 to +15 dB |
@@ -143,6 +163,10 @@ A GE-7 style graphic EQ with seven octave bands from 100 Hz to 6.4 kHz and a **L
 ## High Pass, Low Pass and Band Pass
 
 Three filters with a drawn response curve.
+
+![High Pass.](images/fx-highpass.png)
+
+![Band Pass.](images/fx-bandpass.png)
 
 | Filter | Frequency range | Default |
 |---|---|---|
@@ -156,6 +180,8 @@ Three filters with a drawn response curve.
 
 A lo-fi effect that reduces the bit depth and the sample rate.
 
+![Bit Crusher.](images/fx-bitcrusher.png)
+
 | Control | Range | Default |
 |---|---|---|
 | **Drive** | 0 to 24 dB | 0 dB |
@@ -168,6 +194,8 @@ A lo-fi effect that reduces the bit depth and the sample rate.
 
 A Big Muff style fuzz with two clipping stages (oversampled four times).
 
+![Fuzz.](images/fx-fuzz.png)
+
 | Control | Range | Default |
 |---|---|---|
 | **Fuzz** | 0 to 10 | 7 |
@@ -179,6 +207,8 @@ A Big Muff style fuzz with two clipping stages (oversampled four times).
 
 A parallel soft clipper that adds warmth and a little harmonic density, for voices or anything else.
 
+![Saturator.](images/fx-saturator.png)
+
 | Control | Range | Default |
 |---|---|---|
 | **Drive** | 0 to 100 % | 25 % |
@@ -187,6 +217,8 @@ A parallel soft clipper that adds warmth and a little harmonic density, for voic
 ## Parametric EQ
 
 Four bands: a low shelf, two peaking bands and a high shelf, with a response curve.
+
+![Parametric EQ.](images/fx-parametriceq.png)
 
 | Band | Frequency range | Default | Q default |
 |---|---|---|---|
@@ -200,6 +232,8 @@ Each band has **Gain** (−15 to +15 dB), **Freq** and **Q** (0.2 to 8). **Level
 ## Spectra EQ
 
 A 24-band dynamic EQ on an interactive curve, with a spectrum behind it. Add bands on the curve, drag them, and choose their type.
+
+![Spectra EQ.](images/fx-spectraeq.png)
 
 | Control (per band) | Range | What it does |
 |---|---|---|
@@ -222,6 +256,10 @@ A 24-band dynamic EQ on an interactive curve, with a spectrum behind it. Add ban
 
 A swaying delay line with a stereo wet signal. The Flanger has a short delay and feedback; the Chorus a longer delay and none by default.
 
+![Chorus.](images/fx-chorus.png)
+
+![Flanger.](images/fx-flanger.png)
+
 | Control | Chorus | Flanger |
 |---|---|---|
 | **Rate** | 0.05 to 10 Hz (0.8 Hz) | 0.05 to 10 Hz (0.25 Hz) |
@@ -233,6 +271,8 @@ A swaying delay line with a stereo wet signal. The Flanger has a short delay and
 ## Phaser
 
 Four to twelve all-pass stages.
+
+![Phaser.](images/fx-phaser.png)
 
 | Control | Range | Default |
 |---|---|---|
@@ -246,6 +286,8 @@ Four to twelve all-pass stages.
 
 Volume modulation with a sine, triangle or square wave.
 
+![Tremolo.](images/fx-tremolo.png)
+
 | Control | Range | Default |
 |---|---|---|
 | **Rate** | 0.5 to 30 Hz | 5 Hz |
@@ -255,6 +297,8 @@ Volume modulation with a sine, triangle or square wave.
 ## Ring Mod
 
 Multiplies the guitar with a carrier for metallic, bell-like sounds.
+
+![Ring Mod.](images/fx-ringmod.png)
 
 | Control | Range | Default |
 |---|---|---|
@@ -267,6 +311,8 @@ Multiplies the guitar with a carrier for metallic, bell-like sounds.
 
 A brick-wall limiter with a 1 ms lookahead.
 
+![Limiter.](images/fx-limiter.png)
+
 | Control | Range | Default |
 |---|---|---|
 | **Input** | 0 to 24 dB | 0 dB |
@@ -276,6 +322,8 @@ A brick-wall limiter with a 1 ms lookahead.
 ## Multiband Comp
 
 Three bands, split with Linkwitz-Riley crossovers. Each band has its own **Threshold** (−60 to 0 dB, default −24), **Ratio** (1 to 20, default 4:1) and **Gain** (−12 to +12 dB).
+
+![Multiband Comp.](images/fx-multiband.png)
 
 | Control | Range | Default |
 |---|---|---|
@@ -289,6 +337,8 @@ Three bands, split with Linkwitz-Riley crossovers. Each band has its own **Thres
 
 Adds a copy of the guitar shifted in pitch (with a phase vocoder) and mixes it with the dry guitar.
 
+![Harmonizer.](images/fx-harmonizer.png)
+
 | Control | Range | Default |
 |---|---|---|
 | **Shift** | −12 to +12 semitones | +12 |
@@ -298,6 +348,8 @@ Adds a copy of the guitar shifted in pitch (with a phase vocoder) and mixes it w
 ## Delay
 
 An analog-style delay: the **Tone** control darkens the repeats in the feedback loop. Changing **Time** while playing bends the pitch, like tape.
+
+![Delay.](images/fx-delay.png)
 
 | Control | Range | Default |
 |---|---|---|
@@ -315,6 +367,8 @@ With **Sync** on, the time follows the tempo (the project tempo in Redwing) in t
 
 A stereo reverb.
 
+![Reverb.](images/fx-reverb.png)
+
 | Control | Range | Default |
 |---|---|---|
 | **Decay** | 0 to 10 | 5 |
@@ -324,6 +378,8 @@ A stereo reverb.
 ## Shimmer
 
 A reverb whose tail is shifted up an octave and fed back in, for glassy, rising pads.
+
+![Shimmer.](images/fx-shimmer.png)
 
 | Control | Range | Default |
 |---|---|---|
@@ -335,6 +391,8 @@ A reverb whose tail is shifted up an octave and fed back in, for glassy, rising 
 ## Pitch Correction
 
 Pulls a sung note to the nearest note of the key. For **one voice at a time**: chords and several singers on one track are not corrected.
+
+![Pitch Correction.](images/fx-pitchcorrection.png)
 
 | Control | Range | Default |
 |---|---|---|
@@ -366,6 +424,8 @@ It hears pitches up to 1000 Hz. Consonants, breaths and silence pass as they are
 
 The small jobs on any track or bus.
 
+![Utility.](images/fx-utility.png)
+
 | Control | Range | Default |
 |---|---|---|
 | **Gain** | -24 to +24 dB | 0 dB |
@@ -379,6 +439,8 @@ The phase is inverted before the width and mono, so you can mend an out-of-phase
 ## Meter
 
 Shows how loud a track, a bus or the master is, without changing the sound.
+
+![Meter.](images/fx-meter.png)
 
 - **Momentary** (the last 400 ms), **Short term** (the last 3 s) and **Integrated** (everything since the last reset, pauses left out) loudness in LUFS, as in ITU-R BS.1770.
 - **True peak** in dBTP: the highest peak since the last reset, including peaks between samples.
