@@ -2,7 +2,7 @@
 
 *A multitrack recording studio with its own effects and instruments: audio, MIDI and VST3 plugins in one soft, uncluttered window.*
 
-Version 0.10.0-beta
+Version 0.10.1-beta
 
 ## Welcome to Redwing
 
