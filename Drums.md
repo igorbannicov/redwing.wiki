@@ -29,7 +29,7 @@ You can also unpack a kit there by hand: each kit goes in its own folder with it
 
 ## The Drums window
 
-Drums has four pages, chosen with the buttons at the top: **KIT**, **MIXER**, **GROOVES** and **MAP**, plus **ABOUT** for the kit credits. The header also holds:
+Drums has four pages, chosen with the buttons at the top: **KIT**, **MIXER**, **GROOVES** and **MAP**. The header also holds:
 
 - **MENU**: *Settings…*, *Download kits…*, *Export .drumpack pack…*, *Open kits folder…* and *Window size…*.
 - The **kit list**: every kit found in your kits folder. The line next to it shows what is loaded (for example "CrocellKit, 27 instruments, 6.18 GB").
