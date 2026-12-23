@@ -10,6 +10,7 @@ These are the defaults. Every one can be changed in **File → Options → Short
 | Play / pause | <kbd>Space</kbd> |
 | Record | <kbd>Ctrl</kbd>+<kbd>R</kbd> |
 | Repeat (loop) | <kbd>R</kbd> |
+| Punch in/out | <kbd>Ctrl</kbd>+<kbd>Shift</kbd>+<kbd>R</kbd> |
 | Metronome | <kbd>Ctrl</kbd>+<kbd>Shift</kbd>+<kbd>M</kbd> |
 | Insert a marker | <kbd>M</kbd> |
 | Insert a region from the time selection | <kbd>Shift</kbd>+<kbd>R</kbd> |
@@ -40,6 +41,7 @@ These are the defaults. Every one can be changed in **File → Options → Short
 |---|---|
 | New track | <kbd>Ctrl</kbd>+<kbd>T</kbd> |
 | Remove the selected track | <kbd>Ctrl</kbd>+<kbd>Delete</kbd> |
+| Duplicate the selected tracks | <kbd>Ctrl</kbd>+<kbd>Shift</kbd>+<kbd>D</kbd> |
 | New / open / save session | <kbd>Ctrl</kbd>+<kbd>N</kbd> / <kbd>O</kbd> / <kbd>S</kbd> |
 | Render the mix | <kbd>Ctrl</kbd>+<kbd>Alt</kbd>+<kbd>R</kbd> |
 | Options | <kbd>Ctrl</kbd>+<kbd>P</kbd> or <kbd>Ctrl</kbd>+<kbd>,</kbd> |
@@ -48,6 +50,15 @@ These are the defaults. Every one can be changed in **File → Options → Short
 | Zoom to fit | <kbd>F</kbd> or <kbd>Ctrl</kbd>+<kbd>0</kbd> |
 
 Commands without a default key (Smart Tempo, Auto stretch markers, Reverse as a new take, the markers list and others) can be given one in the Shortcuts page.
+
+## MIDI controllers
+
+A MIDI controller (knobs, faders, pads, a foot pedal) can drive Redwing. Enable the device on **File → Options → Audio and MIDI** first.
+
+- **Any action.** Open **Options → Shortcuts**, select the action, press **MIDI learn** and move a knob or press a key or pad. The action now shows a second cap, for example *CC 64* or *Note 36*. A key or pad runs it when pressed; a knob or pedal runs it once each time it crosses the middle. **Remove MIDI** takes the binding away.
+- **Faders, pan, mute and solo.** Right-click a mixer strip (its name or the empty space) and choose **MIDI learn: volume**, **pan**, **mute** or **solo**, then move the control. A knob sets the value (the fader runs from −∞ to +12 dB, pan from left to right); a key or pad toggles mute and solo. The master strip has volume.
+- A control is tied to one thing: binding it again moves it. A binding made on one MIDI channel hears only that channel; learning from the controller ties it to the channel it sent on.
+- The bindings are saved with the program settings, not with the session. The remote control has `midi.control.*` methods for them.
 
 ---
 [← Lo-Fi and Transient Shaper](Lo-Fi-and-Transient-Shaper) · [Folders and files →](Folders-and-files)

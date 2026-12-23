@@ -8,6 +8,7 @@ A clip can hold several **takes**: alternative recordings of the same part. Redw
 
 - **Recording over a clip.** If you record on a track where a clip already starts inside the new recording, the new pass becomes a take of that clip. It is the one that plays; the older sound moves to a take lane.
 - **Loop recording.** Turn the loop on, start recording inside it and keep playing. Every lap becomes a take of one clip; the last lap plays and the earlier ones are in the lanes. (MIDI tracks do not make laps.)
+- **Punch in/out.** Select a stretch of time on the ruler and press **Punch** on the transport bar (<kbd>Ctrl</kbd>+<kbd>Shift</kbd>+<kbd>R</kbd>). Record from before the stretch: the project plays up to the punch-in, only the stretch is recorded, and the recording stops at the punch-out while the music goes on. The new piece replaces what was under it; the rest of the old take stays on both sides. The punch follows the time selection, like Repeat.
 - **Combine clips as takes.** Select several clips on a track, right-click → **Combine the selected clips as takes**. The first clip keeps the others as its takes.
 - **Reverse as a new take** and **Render as a new take** (below).
 

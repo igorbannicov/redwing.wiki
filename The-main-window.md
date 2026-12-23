@@ -29,6 +29,7 @@ Right-click a header for:
 - **New track for an instrument output**, for a multi-output instrument (see Plugins and VST3).
 - **Play an instrument output on this track**: this track, already there, receives one output of a multi-output instrument. Pick the ticked output again to take it away. A send from that instrument to this track is removed, because it would add the whole instrument on top.
 - **Detect chords** and **Remove chords** (see Chords).
+- **Duplicate track** (**Duplicate the chosen tracks** with several): copies the track with its clips, plugins, envelopes and routing right after it, named «… copy». On a folder it copies the tracks inside too. One undo step. Also **Track → Duplicate the selected tracks** (<kbd>Ctrl</kbd>+<kbd>Shift</kbd>+<kbd>D</kbd>).
 - **Delete track** (can be undone). On a folder, **Delete track with the tracks inside** removes the whole folder.
 
 A track that is **frozen** is tinted blue and marked FROZEN in its header.
@@ -47,6 +48,8 @@ The other two icons there close the bottom panel and move its view into a window
 **Drag a window into the bottom panel** by its header: a detached view. Drop it on the open panel, or at the bottom edge of the main window where a closed one would open (the place lights up). Redwing remembers the layout.
 
 When the mixer is too low for everything, its strips give up controls, the least used first: the plugin list folds into one **FX** button with their number (it opens the plugin chain), then output and sends go, then the dB value (it shows while you drag the fader), the pan knob and the plugin button. The name, the fader, the meter and **R**, **M**, **S** always stay.
+
+**The status line.** Right of the panel buttons at the bottom of the window is a line of text. It shows the hint of the control under the mouse, and otherwise the latest message (a new one is highlighted for a few seconds, then stays dim). Click it for the list of the recent messages with their times.
 
 ## Zoom, scroll and follow
 
