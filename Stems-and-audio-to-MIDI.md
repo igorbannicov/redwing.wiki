@@ -13,4 +13,4 @@ Both run on your own computer; none of your audio is sent anywhere. Long files t
 > The stem model is not part of Redwing. The first time you separate stems, Redwing downloads it once (110 or 170 MB, into `Documents/Redwing/Models`) and checks it. This needs the `curl` program, which Windows 10 and later include and Ubuntu has as a package. The weights of this model come from Meta's Demucs, whose licence for them is not clear, so use stem separation for non-commercial work only.
 
 ---
-[← Mix doctor and reference](Mix-doctor-and-reference) · [Remote control →](Remote-control)
+[← Mix doctor and reference](Mix-doctor-and-reference) · [Pitch editor →](Pitch-editor)

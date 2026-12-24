@@ -15,6 +15,7 @@
 - [Trouble Spot](Trouble-Spot)
 - [Mix doctor and reference](Mix-doctor-and-reference)
 - [Stems and audio to MIDI](Stems-and-audio-to-MIDI)
+- [Pitch editor](Pitch-editor)
 - [Remote control](Remote-control)
 - [Look and options](Look-and-options)
 - [Effects](Effects)
