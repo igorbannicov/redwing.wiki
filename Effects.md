@@ -43,9 +43,13 @@ Removes background noise from a voice: hiss, fans, computer hum and room tone.
 
 ## Compressor
 
-A Dyna Comp style compressor. **Sustain** lowers the threshold and raises the ratio together, with automatic makeup gain. **Blend** mixes in the dry sound for parallel compression.
+A compressor with two modes; the **Simple** and **Full** buttons in the header switch between them. Simple is a Dyna Comp style compressor with four knobs. Full has every control, linked stereo channels and a sidechain input. A new Compressor, and one from an older session, opens in Simple.
 
-![Compressor.](images/fx-compressor.png)
+### Simple
+
+**Sustain** lowers the threshold and raises the ratio together, with automatic makeup gain. **Blend** mixes in the dry sound for parallel compression.
+
+![Compressor, Simple mode.](images/fx-compressor.png)
 
 | Control | Range | Default |
 |---|---|---|
@@ -53,6 +57,38 @@ A Dyna Comp style compressor. **Sustain** lowers the threshold and raises the ra
 | **Attack** | 1 to 50 ms | 1 ms |
 | **Level** | -12 to 12 dB | 0 dB |
 | **Blend** | 0 to 100 % | 100 % |
+
+### Full
+
+The left graph is the curve: the output level against the input level. The right graph shows the last three seconds: the input, the output, and the reduction hanging from the top, with its largest value in dB.
+
+![Compressor, Full mode.](images/fx-compressor-full.png)
+
+| Control | Range | Default | What it does |
+|---|---|---|---|
+| **Threshold** | -60 to 0 dB | -24 dB | The level where compression starts. |
+| **Ratio** | 1:1 to ∞:1 | 4:1 | How much of the level above the threshold is taken away. ∞:1 does not let it past the threshold once **Attack** has passed. |
+| **Attack** | 0.1 to 200 ms | 5 ms | How fast the level goes down. |
+| **Hold** | 0 to 500 ms | 20 ms | How long the reduction stays before the release. |
+| **Release** | 10 to 2000 ms | 150 ms | How fast the level comes back. |
+| **Knee** | 0 to 24 dB | 6 dB | How gradually compression sets in around the threshold. |
+| **Range** | 0 to 60 dB | No limit | The most the level may go down. At 6 dB it never drops by more than 6 dB. |
+| **Makeup** | -12 to 24 dB | 0 dB | Gain after the compression. |
+| **Auto Makeup** | On/Off | Off | Sets the makeup from the threshold, ratio, knee and range. With **External** it is 0 dB. |
+| **Auto Release** | On/Off | Off | Makes the release follow the signal: short peaks come back in about 30 ms, a reduction that has lasted a while (about 12 dB for 400 ms) in a second. **Release** is not used then. |
+| **Mix** | 0 to 100 % | 100 % | How much of the compressed sound is mixed with the dry one. |
+| **Stereo Link** | 0 to 100 % | 100 % | At 100 % both channels go down together and the stereo picture stays in place. At 0 % each works on its own. |
+| **Detector** | Peak, RMS | Peak | Peak catches single hits, RMS follows the average loudness. |
+| **Sidechain** | Internal, External | Internal | What the detector listens to: the track itself or the sidechain input. |
+| **High-pass** | Off, 21 to 1000 Hz | Off | Takes the lows out of what the detector hears, so that they do not drive the compression. The sound itself is not filtered. |
+| **Low-pass** | 1000 to 20000 Hz | Off | Takes the highs out of what the detector hears, together with **High-pass** it leaves a band. The sound itself is not filtered. |
+| **Lookahead** | 0 to 10 ms | Off | Delays the sound by this much, so that the reduction can start before a peak arrives and the attack does not let its first part through. The plugin reports the delay to the host, which lines the other tracks up with it. Off: no delay. Simple has no lookahead. |
+| **Listen** | On/Off | Off | Plays what the detector hears. |
+
+> [!TIP]
+> **To duck a bass under a kick**
+>
+> Put the Compressor on the bass track, switch it on and choose **Full** and **External**. On the kick track add a send to the **sidechain** input of the bass track. Lower **Threshold** until the bass goes down with every kick, set how deep with **Range** and how fast it comes back with **Release**.
 
 ## De-Esser
 
@@ -82,6 +118,25 @@ Slowly raises quiet passages and lowers loud ones towards a target loudness, the
 > **A voice chain**
 >
 > For speech or singing put these on one track, in this order: **High Pass**, **Denoiser**, **Noise Gate**, **De-Esser**, an EQ, **Leveler**, **Compressor**, **Saturator**, **Reverb** or **Delay**, **Limiter**.
+
+## Vocal Rider
+
+Rides the vocal fader for you: brings the voice to a target level, and no further than the range you allow. Below **Floor** (pauses, breaths) the fader stands still. **Leveler** does this with one knob; here you set each part yourself. The **RIDE** bar shows where the fader is now.
+
+![Vocal Rider.](images/fx-vocalrider.png)
+
+| Control | Range | Default |
+|---|---|---|
+| **Target** | -40 to -6 dB | -18 dB |
+| **Above Music** | -12 to 12 dB | 0 dB |
+| **Range** | 0 to 12 dB | 6 dB |
+| **Speed** | 0 to 100 % | 50 % |
+| **Floor** | -70 to -20 dB | -45 dB |
+| **Output** | -12 to 12 dB | 0 dB |
+
+**Follow music** holds the voice not at a fixed level but **Above Music** from the level of the music, so it rises with a loud chorus. Send the music without the voice to the **sidechain** input of the vocal track. With nothing on the sidechain, **Target** applies.
+
+Put it before the compressor: the compressor then gets an even voice and works less.
 
 ## Overdrive
 
@@ -205,14 +260,17 @@ A Big Muff style fuzz with two clipping stages (oversampled four times).
 
 ## Saturator
 
-A parallel soft clipper that adds warmth and a little harmonic density, for voices or anything else.
+Saturation that adds warmth and harmonic density, mixed in parallel. **Type** picks the character: **Tube** (asymmetric, warm), **Tape** (soft, duller as it is driven) or **Transistor** (clean until a hard edge). **Tone** tilts the saturated sound darker or brighter. The level stays matched as you turn **Drive**, so what you hear is the character, not the volume.
 
 ![Saturator.](images/fx-saturator.png)
 
 | Control | Range | Default |
 |---|---|---|
+| **Type** | Tube, Tape, Transistor | Tube |
 | **Drive** | 0 to 100 % | 25 % |
+| **Tone** | -100 to 100 % | 0 % |
 | **Mix** | 0 to 100 % | 50 % |
+| **Output** | -12 to 12 dB | 0 dB |
 
 ## Parametric EQ
 
@@ -228,6 +286,14 @@ Four bands: a low shelf, two peaking bands and a high shelf, with a response cur
 | **High** | 2 to 16 kHz | 6 kHz | 0.7 |
 
 Each band has **Gain** (−15 to +15 dB), **Freq** and **Q** (0.2 to 8). **Level** (−12 to +12 dB) sets the output.
+
+## Mid-Side EQ
+
+Splits a stereo sound into the **mid** (what both channels share: vocals, kick, bass) and the **side** (what sets them apart: the width of guitars, reverb, cymbals), equalises each on its own and puts them back together. Cut the lows of the side to keep the bass in the middle, lift the highs of the side to open a guitar wall, or dip the mid where the vocal needs room. A mono input has no side and comes out as the mid.
+
+![Mid-Side EQ.](images/fx-midsideeq.png)
+
+Each of the two paths, **Mid** and **Side**, has a low shelf, a peak and a high shelf, each with **Gain** (−15 to +15 dB) and **Freq**, the peak with **Q** (0.2 to 8) too, and a **Level** (−12 to +12 dB). **Side Level** at the bottom narrows the sound, at the top widens it. **Mono Below** (20 to 400 Hz, off at 20) takes everything under that frequency out of the side, so the bass stays in the middle; the side's own low shelf then works above it.
 
 ## Spectra EQ
 
@@ -268,6 +334,22 @@ A swaying delay line with a stereo wet signal. The Flanger has a short delay and
 | **Feedback** | −90 to +90 % (0 %) | −90 to +90 % (50 %) |
 | **Mix** | 0 to 100 % (50 %) | 0 to 100 % (50 %) |
 
+## Doubler
+
+A double of the take for vocals and guitars: two copies of the sound, one to each side, each a little late and with its timing wandering the way a second performance would. They sit under the original, which stays in the middle. Both copies are always late, so there is no latency.
+
+![Doubler.](images/fx-doubler.png)
+
+| Control | Range | Default |
+|---|---|---|
+| **Delay** | 10 to 60 ms | 25 ms |
+| **Variation** | 0 to 100 % | 50 % |
+| **Speed** | 0.1 to 3 Hz | 0.6 Hz |
+| **Width** | 0 to 100 % | 100 % |
+| **Mix** | 0 to 100 % | 50 % |
+
+**Variation** is how far each copy's timing wanders, **Speed** how fast; at 0 the copies are plain echoes. **Width** 0 puts both copies in the middle.
+
 ## Phaser
 
 Four to twelve all-pass stages.
@@ -306,6 +388,38 @@ Multiplies the guitar with a carrier for metallic, bell-like sounds.
 | **Wave** | Sine, Square, Saw | |
 | **Mix** | 0 to 100 % | 100 % |
 | **Level** | -12 to 12 dB | 0 dB |
+
+## Auto-Wah
+
+A resonant band-pass filter that follows your playing: the harder the pick attack, the further it moves, from **Bottom** towards **Top** (**Down** goes the other way). **Sensitivity** matches it to the level of your guitar.
+
+![Auto-Wah.](images/fx-autowah.png)
+
+| Control | Range | Default |
+|---|---|---|
+| **Sensitivity** | 0 to 100 % | 50 % |
+| **Attack** | 1 to 100 ms | 10 ms |
+| **Release** | 10 to 1000 ms | 150 ms |
+| **Bottom** | 100 to 800 Hz | 300 Hz |
+| **Top** | 800 to 5000 Hz | 2200 Hz |
+| **Resonance** | 1 to 12 | 4 |
+| **Direction** | Up, Down | Up |
+| **Mix** | 0 to 100 % | 100 % |
+
+## Clipper
+
+Cuts the peaks off at a ceiling, instantly, with no attack or release. On a drum bus it takes the tips off the hits, so the drums get louder without the pumping of a limiter. **Softness** bends the curve in below the ceiling: at 0 % it is a hard clip, higher is rounder and starts earlier.
+
+![Clipper.](images/fx-clipper.png)
+
+| Control | Range | Default |
+|---|---|---|
+| **Drive** | 0 to 24 dB | 0 dB |
+| **Ceiling** | -24 to 0 dB | -1 dB |
+| **Softness** | 0 to 100 % | 25 % |
+| **Output** | -12 to 12 dB | 0 dB |
+
+The clipper runs at four times the sample rate to keep it clean. **CUT** shows how much comes off the peaks. **Match level** takes the drive back off the output, so you compare the sound and not the loudness.
 
 ## Limiter
 
@@ -436,6 +550,24 @@ The small jobs on any track or bus.
 
 The phase is inverted before the width and mono, so you can mend an out-of-phase recording and then fold it to mono.
 
+## Imager
+
+The stereo width of the lows, mids and highs, each on its own. 0 % is mono, 100 % leaves the band as it is, 200 % doubles the sides. A usual start: lows narrow, highs wider. The mono sum does not change at any width.
+
+![Imager.](images/fx-imager.png)
+
+| Control | Range | Default |
+|---|---|---|
+| **Low Width** | 0 to 200 % | 100 % |
+| **Mid Width** | 0 to 200 % | 100 % |
+| **High Width** | 0 to 200 % | 100 % |
+| **Low / Mid** | 40 to 800 Hz | 150 Hz |
+| **Mid / High** | 1000 to 12000 Hz | 4000 Hz |
+
+**Solo** under a width knob plays that band alone, which helps to set the crossovers. A second click brings the others back.
+
+**CORRELATION** near +1 is close to mono, 0 is very wide; below 0 much of the sound disappears when played in mono. On a mono recording the plugin has nothing to widen: use **Doubler** first.
+
 ## Meter
 
 Shows how loud a track, a bus or the master is, without changing the sound.
@@ -460,6 +592,8 @@ Some effects have a **ducking** section for use with a sidechain input (when the
 | **Duck Release** | 10 to 1000 ms | How fast it comes back. |
 
 The High Pass, Low Pass and Band Pass filters and the Graphic, Parametric and Spectra EQs have ducking.
+
+The **Compressor** in Full mode has a sidechain input too: there the sidechain turns the sound down instead of fading an effect. See [Compressor](#compressor).
 
 ## Stereo
 
